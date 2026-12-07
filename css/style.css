@@ -55,19 +55,19 @@ footer{background:var(--ink2);color:#B9C0D4;padding:48px 0;font-size:.9rem}foote
 @media(min-width:700px){.hero h1{white-space:nowrap}}
 
 /* ===== Mobile ===== */
-.burger{display:none;width:46px;height:46px;background:none;border:1px solid #ffffff80;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px}
 .burger span{display:block;width:22px;height:2px;background:#fff}
 .nav-close,.scrim{display:none}
 @media(max-width:1000px){.dgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){
 .logo{font-size:1.45rem}.logo svg{width:32px;height:32px}
-.burger{display:flex}
-nav{position:fixed;top:0;right:0;bottom:0;width:min(82vw,330px);flex-direction:column;align-items:stretch;gap:0;padding:84px 28px 28px;background:var(--ink2);transform:translateX(105%);visibility:hidden;transition:transform .35s ease,visibility .35s;z-index:41;overflow-y:auto}
-nav.open{transform:none;visibility:visible;box-shadow:-20px 0 50px #0008}
+#hdr{justify-content:flex-start;gap:6px}.burger{display:flex;order:-1;margin-left:-11px}
+nav{position:fixed;top:0;left:0;bottom:0;width:min(82vw,330px);flex-direction:column;align-items:stretch;gap:0;padding:84px 28px 28px;background:var(--ink2);transform:translateX(-105%);visibility:hidden;transition:transform .35s ease,visibility .35s;z-index:41;overflow-y:auto}
+nav.open{transform:none;visibility:visible;box-shadow:20px 0 50px #0008}
 nav a{padding:16px 4px;font-size:1.1rem;border-bottom:1px solid #ffffff22}
 nav a.on{color:#F0C25A;border-color:#ffffff22}
 nav a.cta{margin:26px 0 0;text-align:center;border:0;padding:15px}
-.nav-close{display:block;position:absolute;top:18px;right:18px;width:44px;height:44px;background:none;border:1px solid #ffffff55;color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
+.nav-close{display:block;position:absolute;top:18px;left:17px;width:44px;height:44px;background:none;border:0;color:#fff;font-size:2.2rem;line-height:1;cursor:pointer}
 .scrim{display:block;position:fixed;inset:0;background:#0E1932aa;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
 .scrim.on{opacity:1;pointer-events:auto}
 body.lock{overflow:hidden}
